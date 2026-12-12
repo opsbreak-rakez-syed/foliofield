@@ -1,0 +1,7 @@
+numpy==2.5.5
+scipy==1.18.1
+torch==2.14.1
+zarr==3.4.2
+requests==2.34.2
+tifffile==2026.11.26
+Pillow==13.0.0

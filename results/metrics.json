@@ -1,0 +1,79 @@
+{
+  "A": {
+    "pixels": 57852,
+    "correlation": 0.9346,
+    "labeled": 44823,
+    "positive": 30513,
+    "baseline_auc": 0.7668,
+    "volume_auc": 0.7629,
+    "on_surface": 0.2811,
+    "nearby": 0.0452
+  },
+  "B": {
+    "pixels": 61561,
+    "correlation": 0.7651,
+    "labeled": 56390,
+    "positive": 24862,
+    "baseline_auc": 0.8526,
+    "volume_auc": 0.7807,
+    "on_surface": 0.2349,
+    "nearby": 0.0297
+  },
+  "C": {
+    "pixels": 38845,
+    "correlation": 0.6188,
+    "labeled": 38041,
+    "positive": 21512,
+    "baseline_auc": 0.62,
+    "volume_auc": 0.6468,
+    "on_surface": 0.2108,
+    "nearby": 0.043
+  },
+  "D": {
+    "pixels": 67482,
+    "correlation": 0.6959,
+    "labeled": 52585,
+    "positive": 27442,
+    "baseline_auc": 0.705,
+    "volume_auc": 0.6058,
+    "on_surface": 0.2669,
+    "nearby": 0.0204
+  },
+  "E": {
+    "pixels": 46414,
+    "correlation": 0.8229,
+    "labeled": 40709,
+    "positive": 22292,
+    "baseline_auc": 0.8246,
+    "volume_auc": 0.7836,
+    "on_surface": 0.3286,
+    "nearby": 0.0383
+  },
+  "F": {
+    "pixels": 50142,
+    "correlation": 0.9081,
+    "labeled": 0,
+    "positive": 0,
+    "baseline_auc": null,
+    "volume_auc": null,
+    "on_surface": 0.1319,
+    "nearby": 0.0457
+  },
+  "G": {
+    "pixels": 50621,
+    "correlation": 0.9608,
+    "labeled": 0,
+    "positive": 0,
+    "baseline_auc": null,
+    "volume_auc": null,
+    "on_surface": 0.1573,
+    "nearby": 0.0436
+  },
+  "macro": {
+    "correlation": 0.8152,
+    "baseline_auc": 0.7538,
+    "volume_auc": 0.716,
+    "on_surface": 0.2302,
+    "nearby": 0.038
+  }
+}
